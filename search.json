@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$"
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\nRaney Transducers and the Lowest Point of the n-Lagrange Spectrum\nBrandon Dong, Soren Dupont, Evan M. O’Dorney, and W. Theo Waitkus.\nIntegers 25 (2025), #A47.\nJournal · DOI: 10.5281/zenodo.15536300 · PDF"
+  },
+  {
+    "objectID": "research.html#talks",
+    "href": "research.html#talks",
+    "title": "Research",
+    "section": "Talks",
+    "text": "Talks\n\nDynamics of the Fermat Quotient\nNumber Theory Seminar, Oklahoma State University — November 2026\nSlides (PDF)"
+  },
+  {
+    "objectID": "solutions/index.html",
+    "href": "solutions/index.html",
+    "title": "Solutions",
+    "section": "",
+    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\n\n\n\n\n\n\nUnofficial solutions to selected exercises."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\n\n\n\n\n\nAbout this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Theo Waitkus",
+    "section": "",
+    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\n\n\nMathematics & Research\nI am a graduate teaching assistant at Oklahoma State University specializing in number theory."
+  },
+  {
+    "objectID": "notes/index.html",
+    "href": "notes/index.html",
+    "title": "Expository Notes",
+    "section": "",
+    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\n\n\n\n\n\nShort expository notes on topics in number theory, commutative algebra, and non-Archimedean dynamics.\n\nAbhyankar’s Inequality and Berkovich’s Classification Theorem — Basic introduction to valuation theory, including a proof of Abhyankar’s inequality. Berkovich’s classification theorem is then proved using this inequality."
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "Posts",
+    "section": "",
+    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\n\n\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+  }
+]
