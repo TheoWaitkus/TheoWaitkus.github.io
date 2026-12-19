@@ -25,7 +25,21 @@
     "href": "solutions/index.html",
     "title": "Solutions",
     "section": "",
-    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\n\n\n\n\n\n\nUnofficial solutions to selected exercises."
+    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\nThese are my unofficial solutions to selected exercises from different texts. I consider working through and writing up exercises essential to learning mathematics, and I maintain these notes as part of that practice."
+  },
+  {
+    "objectID": "solutions/index.html#commutative-algebra",
+    "href": "solutions/index.html#commutative-algebra",
+    "title": "Solutions",
+    "section": "Commutative Algebra",
+    "text": "Commutative Algebra\n\nLorenzo Ramero, Grimoire d’Algèbre Commutative\nSolutions PDF (work in progress)"
+  },
+  {
+    "objectID": "solutions/index.html#non-archimedean-dynamics",
+    "href": "solutions/index.html#non-archimedean-dynamics",
+    "title": "Solutions",
+    "section": "Non-Archimedean Dynamics",
+    "text": "Non-Archimedean Dynamics\n\nRobert L. Benedetto, Dynamics in One Non-Archimedean Variable\nSolutions PDF (coming soon)"
   },
   {
     "objectID": "about.html",
@@ -46,7 +60,21 @@
     "href": "notes/index.html",
     "title": "Expository Notes",
     "section": "",
-    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\n\n\n\n\n\nShort expository notes on topics in number theory, commutative algebra, and non-Archimedean dynamics.\n\nAbhyankar’s Inequality and Berkovich’s Classification Theorem — Basic introduction to valuation theory, including a proof of Abhyankar’s inequality. Berkovich’s classification theorem is then proved using this inequality."
+    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\nExpository notes, course papers, and talk slides."
+  },
+  {
+    "objectID": "notes/index.html#papers-projects",
+    "href": "notes/index.html#papers-projects",
+    "title": "Expository Notes",
+    "section": "Papers & Projects",
+    "text": "Papers & Projects\n\nAbhyankar’s Inequality and Berkovich’s Classification Theorem — Basic introduction to valuation theory, including a proof of Abhyankar’s inequality. Berkovich’s classification theorem is then proved using this inequality."
+  },
+  {
+    "objectID": "notes/index.html#talk-slides",
+    "href": "notes/index.html#talk-slides",
+    "title": "Expository Notes",
+    "section": "Talk Slides",
+    "text": "Talk Slides\n\nDynamics of the Fermat Quotient (November 2026)\nSlides PDF — Seminar talk slides."
   },
   {
     "objectID": "posts/index.html",
