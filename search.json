@@ -11,14 +11,14 @@
     "href": "research.html#publications",
     "title": "Research",
     "section": "Publications",
-    "text": "Publications\n\nRaney Transducers and the Lowest Point of the n-Lagrange Spectrum\nBrandon Dong, Soren Dupont, Evan M. O’Dorney, and W. Theo Waitkus.\nIntegers 25 (2025), #A47.\nJournal · DOI: 10.5281/zenodo.15536300 · PDF"
+    "text": "Publications\n\nRaney Transducers and the Lowest Point of the n-Lagrange Spectrum\nBrandon Dong, Soren Dupont, Evan M. O’Dorney, and W. Theo Waitkus.\nIntegers 25 (2025), #A47.\nJournal · DOI: 10.5281/zenodo.15536301 · PDF"
   },
   {
     "objectID": "research.html#talks",
     "href": "research.html#talks",
     "title": "Research",
     "section": "Talks",
-    "text": "Talks\n\nDynamics of the Fermat Quotient\nNumber Theory Seminar, Oklahoma State University — November 2026\nSlides (PDF)"
+    "text": "Talks\n\nDynamics of the Fermat Quotient\nNumber Theory Seminar, Oklahoma State University — November 2026\nSlides (PDF) (see also Expository Paper)"
   },
   {
     "objectID": "solutions/index.html",
@@ -40,6 +40,13 @@
     "title": "Solutions",
     "section": "Non-Archimedean Dynamics",
     "text": "Non-Archimedean Dynamics\n\nRobert L. Benedetto, Dynamics in One Non-Archimedean Variable\nSolutions PDF (coming soon)"
+  },
+  {
+    "objectID": "solutions/index.html#number-theory",
+    "href": "solutions/index.html#number-theory",
+    "title": "Solutions",
+    "section": "Number Theory",
+    "text": "Number Theory"
   },
   {
     "objectID": "about.html",
@@ -67,7 +74,7 @@
     "href": "notes/index.html#papers-projects",
     "title": "Expository Notes",
     "section": "Papers & Projects",
-    "text": "Papers & Projects\n\nAbhyankar’s Inequality and Berkovich’s Classification Theorem — Basic introduction to valuation theory, including a proof of Abhyankar’s inequality. Berkovich’s classification theorem is then proved using this inequality."
+    "text": "Papers & Projects\n\nAbhyankar’s Inequality and Berkovich’s Classification Theorem - Basic introduction to valuation theory, including a proof of Abhyankar’s inequality. Berkovich’s classification theorem is then proved using this inequality.\np-adic Numbers and the Dynamics of the Fermat Quotient - Brief introduction to p-adic numbers, and establishment of a dynamical conjugacy of the Fermat quotient with the shift map on p symbols."
   },
   {
     "objectID": "notes/index.html#talk-slides",
