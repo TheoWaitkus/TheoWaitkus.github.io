@@ -49,13 +49,6 @@
     "text": "Number Theory"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "$$\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Cp}{\\mathbb{C}_p}\n\\newcommand{\\N}{\\mathbb{N}}\n\\newcommand{\\Orb}{\\operatorname{Orb}}\n\\newcommand{\\GO}{\\operatorname{GO}}\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\Q}{\\mathbb{Q}}\n\\newcommand{\\R}{\\mathbb{R}}\n\\newcommand{\\C}{\\mathbb{C}}\n\\newcommand{\\F}{\\mathbb{F}}\n\\newcommand{\\Zp}{\\mathbb{Z}_p}\n\\newcommand{\\Qp}{\\mathbb{Q}_p}\n$$\n\n\n\n\n\nAbout this site"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Theo Waitkus",
